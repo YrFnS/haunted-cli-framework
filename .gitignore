@@ -1,0 +1,11 @@
+node_modules/
+dist/
+build/
+*.log
+.env
+.DS_Store
+coverage/
+*.tgz
+
+# Keep .kiro directory for hackathon submission
+# DO NOT ignore .kiro/ - required for judging

@@ -1,0 +1,13 @@
+{
+  "name": "Build on Save",
+  "description": "Compile TypeScript when source files change",
+  "trigger": {
+    "type": "onFileSave",
+    "filePattern": "src/**/*.ts"
+  },
+  "action": {
+    "type": "command",
+    "command": "npm run build"
+  },
+  "enabled": true
+}

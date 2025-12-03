@@ -1,0 +1,13 @@
+{
+  "name": "Test on Save",
+  "description": "Automatically run tests when TypeScript files are saved",
+  "trigger": {
+    "type": "onFileSave",
+    "filePattern": "**/*.ts"
+  },
+  "action": {
+    "type": "command",
+    "command": "npm test"
+  },
+  "enabled": true
+}

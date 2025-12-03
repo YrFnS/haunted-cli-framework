@@ -1,0 +1,24 @@
+{
+  "services": [
+    {
+      "name": "Google",
+      "url": "https://www.google.com",
+      "timeout": 5000
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com",
+      "timeout": 5000
+    },
+    {
+      "name": "NPM Registry",
+      "url": "https://registry.npmjs.org",
+      "timeout": 5000
+    },
+    {
+      "name": "Localhost (likely down)",
+      "url": "http://localhost:3000",
+      "timeout": 2000
+    }
+  ]
+}
